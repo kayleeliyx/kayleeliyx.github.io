@@ -100,6 +100,7 @@
   image: har-review.jpg
   note: Best Paper Award
   links:
+    - { label: PDF, url: "assets/papers/Zhang_Li_HAR_Review_Sensors2022.pdf" }
     - { label: Paper, url: "https://doi.org/10.3390/s22041476" }
     - { label: arXiv, url: "https://arxiv.org/abs/2111.00418" }
 
